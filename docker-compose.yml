@@ -1,0 +1,13 @@
+
+services:
+  student-app:
+    build: .
+    container_name: student-management-app
+    ports:
+      - "5000:5000"
+    volumes:
+      - student_data:/app/instance
+    restart: unless-stopped
+
+volumes:
+  student_data:
